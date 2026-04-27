@@ -1,18 +1,23 @@
-<h1 align="center">Hi 👋, I'm Payal R Patil</h1>
-
+<!-- Top Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Learner;Passionate+Coder;Future+Software+Engineer🚀" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Payal%20R%20Patil&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00CFFF&size=24&center=true&vCenter=true&width=600&lines=Building+Real-World+Projects;Java+Full+Stack+Developer;Spring+Learner;Future+Software+Engineer🚀" />
 </p>
 
 ---
 
-## 👩‍💻 About Me  
+## 🙋‍♀️ About Me  
 
 - 🎓 Computer Science Student  
-- 💻 Passionate about Java Full Stack Development  
+- 💻 Passionate about **Java Full Stack Development**  
 - 🌱 Currently learning **Spring Framework**  
-- 🚀 Building real-world projects  
+- 🚀 Interested in building real-world applications  
 - 🎯 Goal: Become a skilled Software Developer  
+- 📧 Email: **pp6410573@gmail.com**  
 
 ---
 
@@ -36,9 +41,9 @@
 
 ## 🚀 Projects  
 
-✨ Working on full stack applications  
+✨ Working on real-world development projects  
+✨ Building full stack applications  
 ✨ Exploring new technologies  
-✨ Improving coding skills daily  
 
 ---
 
@@ -50,12 +55,7 @@
 
 ---
 
-## 📫 Contact Me  
-
-📧 **Email:** pp6410573@gmail.com  
-
----
-
+<!-- Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0047FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
 </p>
